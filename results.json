@@ -1,0 +1,89 @@
+{
+  "best_model": "Logistic Regression",
+  "threshold": 0.6,
+  "test_metrics_threshold_0_5": {
+    "threshold": 0.5,
+    "accuracy": 0.7381121362668559,
+    "precision": 0.504302925989673,
+    "recall": 0.7834224598930482,
+    "f1": 0.6136125654450262,
+    "roc_auc": 0.8416053114262835,
+    "pr_auc": 0.6323762931608851,
+    "confusion_matrix": [
+      [
+        747,
+        288
+      ],
+      [
+        81,
+        293
+      ]
+    ]
+  },
+  "test_metrics": {
+    "threshold": 0.6,
+    "accuracy": 0.7629524485450674,
+    "precision": 0.5409836065573771,
+    "recall": 0.7058823529411765,
+    "f1": 0.6125290023201856,
+    "roc_auc": 0.8416053114262835,
+    "pr_auc": 0.6323762931608851,
+    "confusion_matrix": [
+      [
+        811,
+        224
+      ],
+      [
+        110,
+        264
+      ]
+    ]
+  },
+  "net_savings_test": {
+    "contact_nobody": 0.0,
+    "contact_everyone": -14746.360000000015,
+    "model_threshold_0_5": 34213.81999999998,
+    "model_tuned_threshold": 34248.07999999999,
+    "customers_contacted_tuned": 488,
+    "assumptions": {
+      "offer_cost": 80.0,
+      "save_rate": 0.3,
+      "months_kept": 12
+    }
+  },
+  "cv_comparison": [
+    {
+      "model": "Logistic Regression",
+      "cv_roc_auc": 0.8455,
+      "cv_pr_auc": 0.6579,
+      "cv_recall": 0.7993,
+      "cv_precision": 0.5179
+    },
+    {
+      "model": "Random Forest",
+      "cv_roc_auc": 0.8446,
+      "cv_pr_auc": 0.654,
+      "cv_recall": 0.7579,
+      "cv_precision": 0.5394
+    },
+    {
+      "model": "Gradient Boosting",
+      "cv_roc_auc": 0.8392,
+      "cv_pr_auc": 0.6514,
+      "cv_recall": 0.7619,
+      "cv_precision": 0.5375
+    }
+  ],
+  "top_features": {
+    "tenure": 0.1561,
+    "MonthlyCharges": 0.0476,
+    "InternetService": 0.0463,
+    "Contract": 0.0393,
+    "TotalCharges": 0.0121,
+    "services_count": 0.0066,
+    "OnlineSecurity": 0.0059,
+    "TechSupport": 0.005,
+    "PaymentMethod": 0.0034,
+    "PaperlessBilling": 0.0024
+  }
+}
